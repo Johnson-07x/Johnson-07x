@@ -102,4 +102,4 @@
 
 <br>
 
-[![Navya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Kasulanavya&theme=react)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Navya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Johnson-07x&theme=react)](https://github.com/ashutosh00710/github-readme-activity-graph)
