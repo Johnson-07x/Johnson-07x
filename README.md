@@ -95,13 +95,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Johnson-07x&theme=tokyonight&hide_border=true" width="45%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Johnson-07x&theme=tokyonight" />
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=Johnson-07x&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Johnson-07x&theme=tokyonight" />
 </p>
 
-<p align="center">
+<br>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnson-07x&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" width="45%"/>
-
-</p>
-
----
+[![Navya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Kasulanavya&theme=react)](https://github.com/ashutosh00710/github-readme-activity-graph)
